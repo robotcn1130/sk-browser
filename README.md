@@ -25,7 +25,7 @@ sudo dpkg -r sk-browser # 卸载
 
 ## 简单说明
 
-- 内核 Chromium 156，两个平台同一版本
+- 内核 Chromium 160，两个平台同一版本
 - Windows 与 Linux 共用一条版本号，Linux 只多 `-linux-amd64-<发行版>` 后缀
 - Windows 的 Flash 由内置的独立宿主进程提供，不需要另外装老插件
 - Linux 的 Flash 由内置 Ruffle 提供，默认启用；AS1/AS2 基本正常，AS3 部分可用，DRM 与本地文件读写不支持
